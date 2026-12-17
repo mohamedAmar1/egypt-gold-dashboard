@@ -1,6 +1,6 @@
 {
   "source": "https://foudalens.com/ar/rates/gold",
-  "updated_at": "2026-12-13T00:37:20Z",
+  "updated_at": "2026-12-17T13:32:05Z",
   "records": [
     {
       "timestamp": "2026-11-27T03:59:52Z",
@@ -66,6 +66,17 @@
         "21": 5935.0,
         "18": 5087.0,
         "14": 3957.0
+      }
+    },
+    {
+      "timestamp": "2026-12-17T13:32:05Z",
+      "fetched_at": "2026-12-17T13:32:05Z",
+      "source_updated_at": null,
+      "prices": {
+        "24": 6669.0,
+        "21": 5835.0,
+        "18": 5002.0,
+        "14": 3890.0
       }
     }
   ]
